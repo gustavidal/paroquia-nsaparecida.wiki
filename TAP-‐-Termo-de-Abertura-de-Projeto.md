@@ -40,17 +40,20 @@ Desenvolvimento de uma landing page institucional para a Paróquia Nossa Senhora
 
 ---
 
-## Equipe do Projeto
+### Equipe do Projeto
 
 | Nome | Responsabilidade | Nível de Autoridade |
 |---|---|---|
 | Gustavo Vidal | Gerente e desenvolvedor único | Total |
-| Pe. Luis Fernando Pazian | Patrocinador | Alta — aprovação de conteúdo e direcionamentos pastorais |
-| Augusto Bispo | Patrocinador | Alta — aprovação de funcionalidades e conteúdo |
 
-**Gerente do Projeto:** Gustavo Vidal
+### Gerente do Projeto
 
-**Patrocinadores:** Pe. Luis Fernando Pazian; e Augusto Bispo
+Gustavo Vidal, Gerente e desenvolvedor único, Total
+
+### Patrocinadores
+
+* Pe. Luis Fernando Pazian (pároco), Alta — aprovação de conteúdo e direcionamentos pastorais
+* Augusto Bispo (coordenador da PASCOM), Alta — aprovação de funcionalidades e conteúdo
 
 ---
 
